@@ -1787,15 +1787,11 @@
 *.aoxlink.net
 *.aoxlite.s3.ap-east-1.amazonaws.com
 *.aoxnetwork.com
-*.aoxnetwork.net
 *.aoxnetwork.org
 *.aoxquest.com
 *.aoxsave.cc
-*.aoxshare.net
 *.aoxspeed.cc
 *.aoxspeed.net
-*.aoxtech.cc
-*.aoxvnet.com
 *.aoxvpn.co
 *.aoxvpn.com
 *.aoxvpn.io
@@ -1890,7 +1886,6 @@
 *.area9.uk
 *.areas.fun
 *.arenaproxy.xyz
-*.areyousure.bostoncareercounselor.com
 *.argovpn.com
 *.argus1.jcconnell.com
 *.ariadnevpn.xyz
@@ -4029,7 +4024,6 @@
 *.delgombe.be
 *.deli-canzone.com
 *.demon.azurewebsites.net
-*.demonzero.space
 *.demy.name
 *.den9ve73l4rwc.cloudfront.net
 *.dendrolatry.karrozzin.cloud-ip.cc
@@ -5567,7 +5561,6 @@
 *.doh.xfinity.com
 *.doh.xorlet.ru
 *.doh.xyz
-*.doh.yspv.ru
 *.doh.ywhost.com
 *.doh.zhongbr.uk
 *.doh.zknt.org
@@ -6925,15 +6918,12 @@
 *.friendlysum.com
 *.frigginpacketyo.global.ssl.fastly.net
 *.frigginpaketyo.global.ssl.fastly.net
-*.frittledb.bostoncareercounselor.com
-*.frittledsocool.bostoncareercounselor.com
 *.frkn.frkn.cloud
 *.frog.dns.qwer.pw
 *.frog.szvy.win
 *.froggies.kozow.com
 *.frogiee1stoolbox.eu.org
 *.frogieeisback-edu.zone.id
-*.frogierecatontop.shop
 *.frogies.global.ssl.fastly.net
 *.frogiesarcade.com
 *.frogiesarcade.dev
@@ -8187,7 +8177,6 @@
 *.ight.vercel.app
 *.ignify.co.uk
 *.iguoniejichang.com
-*.ihaveadream.bostoncareercounselor.com
 *.ihcloud.cc
 *.ihctw.synology.me
 *.iictwid.com
@@ -8718,7 +8707,6 @@
 *.kaiser.int.eu.org
 *.kaiwu.xyz
 *.kaixincloud.top
-*.kaka3yd.cactostel.site
 *.kakaduvpn.blog
 *.kakawka05.duckdns.org
 *.kakocloud.pro
@@ -9330,7 +9318,6 @@
 *.libertyvpn.app
 *.libertyvpn.net
 *.libertyvpn.org
-*.library.bostoncareercounselor.com
 *.libredns.gr
 *.librevpn.org
 *.liebaojiasu.net
@@ -10181,7 +10168,6 @@
 *.nectar39.quest
 *.neibu.911s5.net
 *.nekobox.tools
-*.nekoray.help
 *.nekoray.org
 *.nelsonleung.org
 *.nemuinemui-nemui.easterndns.com
@@ -11116,7 +11102,6 @@
 *.pork.beer
 *.pork.icu
 *.pork.immo
-*.porkssr.com
 *.portal.app.dontdrinkthekoolaid.duckdns.org
 *.portal.dont-let-securly-block-this.duckdns.org
 *.portbj.xyz
@@ -11194,7 +11179,6 @@
 *.privado.live
 *.privado.wtf
 *.privadovpn.com
-*.privadovpn.lol
 *.privana.ru
 *.private-personal.duckdns.org
 *.privatebard.com
@@ -11279,6 +11263,7 @@
 *.proxssl.com
 *.proxtstar.live
 *.proxy-123.com
+*.proxy-best.com
 *.proxy-bypass.com
 *.proxy-cheap.com
 *.proxy-creator-shadow-browser-1.duckdns.org
@@ -12018,7 +12003,6 @@
 *.s17-us2.startpage.com
 *.s18sef67.com
 *.s2.d3mik.ru
-*.s2.eniqx.online
 *.s2wd5kbq.com
 *.s3-oregon-1.s3-us-west-2.amazonaws.com
 *.s4-us2.startpage.com
@@ -12598,6 +12582,7 @@
 *.speedycdn.fun
 *.speedycdn.space
 *.speedycdn.xyz
+*.speedyth.com
 *.spells.myaddr.dev
 *.spicevpn.com
 *.spide.network
@@ -12771,7 +12756,6 @@
 *.studioexpresstt.com
 *.study.englishpapers.online
 *.study.wiki-edu.xyz.cdn.cloudflare.net
-*.studystuff.bostoncareercounselor.com
 *.studysurf.com
 *.stufy.englishpapers.online
 *.stun.su
@@ -13052,6 +13036,7 @@
 *.thanostheoldgrapeguy.lbry.ru
 *.thatswhattheywantyoutothink.bostoncareercounselor.com
 *.the-cloak.com
+*.the-social-proxy.com
 *.the.simplecharity.com
 *.theadblocksg.duckdns.org
 *.thebestestproxyever.bid
@@ -13215,6 +13200,7 @@
 *.tomasvpn.pro
 *.tommattinglyda.site
 *.tonvpn.com
+*.toocoolforschool.donhoo.com
 *.toolara.net
 *.toolcio.com
 *.tools.development.sanluix.org
@@ -14388,6 +14374,7 @@
 *.vpnzebra.com
 *.vpnzo-application.com
 *.vpork.com
+*.vpr.lol
 *.vprskun.com
 *.vps-11cf82ff.vps.ovh.ca
 *.vps-1a.rokian.net
@@ -15164,7 +15151,6 @@
 *.yowhatsthe.date
 *.yowus.html-5.me
 *.yoyovpn.org
-*.yozoragames.mills-family.us
 *.ypork.com
 *.yrikse.com
 *.yrk70rea.com
@@ -17200,15 +17186,11 @@ aoxlink.info
 aoxlink.net
 aoxlite.s3.ap-east-1.amazonaws.com
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -17303,7 +17285,6 @@ area51.mywire.org
 area9.uk
 areas.fun
 arenaproxy.xyz
-areyousure.bostoncareercounselor.com
 argovpn.com
 argus1.jcconnell.com
 ariadnevpn.xyz
@@ -19442,7 +19423,6 @@ dehb.ru
 delgombe.be
 deli-canzone.com
 demon.azurewebsites.net
-demonzero.space
 demy.name
 den9ve73l4rwc.cloudfront.net
 dendrolatry.karrozzin.cloud-ip.cc
@@ -20980,7 +20960,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -22338,15 +22317,12 @@ friend.bedro.cloud
 friendlysum.com
 frigginpacketyo.global.ssl.fastly.net
 frigginpaketyo.global.ssl.fastly.net
-frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
 frkn.frkn.cloud
 frog.dns.qwer.pw
 frog.szvy.win
 froggies.kozow.com
 frogiee1stoolbox.eu.org
 frogieeisback-edu.zone.id
-frogierecatontop.shop
 frogies.global.ssl.fastly.net
 frogiesarcade.com
 frogiesarcade.dev
@@ -23600,7 +23576,6 @@ igenuinelyneed.help
 ight.vercel.app
 ignify.co.uk
 iguoniejichang.com
-ihaveadream.bostoncareercounselor.com
 ihcloud.cc
 ihctw.synology.me
 iictwid.com
@@ -24131,7 +24106,6 @@ kaidenhelpzu.info.north-kazakhstan.su.cdn.cloudflare.net
 kaiser.int.eu.org
 kaiwu.xyz
 kaixincloud.top
-kaka3yd.cactostel.site
 kakaduvpn.blog
 kakawka05.duckdns.org
 kakocloud.pro
@@ -24743,7 +24717,6 @@ libertasvpn.org
 libertyvpn.app
 libertyvpn.net
 libertyvpn.org
-library.bostoncareercounselor.com
 libredns.gr
 librevpn.org
 liebaojiasu.net
@@ -25594,7 +25567,6 @@ nebulo.surge.sh
 nectar39.quest
 neibu.911s5.net
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 nemuinemui-nemui.easterndns.com
@@ -26529,7 +26501,6 @@ popteeeeee-cfcfgcgfchfchfcnnnhgcy.swanndvr.net
 pork.beer
 pork.icu
 pork.immo
-porkssr.com
 portal.app.dontdrinkthekoolaid.duckdns.org
 portal.dont-let-securly-block-this.duckdns.org
 portbj.xyz
@@ -26607,7 +26578,6 @@ privado.io
 privado.live
 privado.wtf
 privadovpn.com
-privadovpn.lol
 privana.ru
 private-personal.duckdns.org
 privatebard.com
@@ -26692,6 +26662,7 @@ proxsei.com
 proxssl.com
 proxtstar.live
 proxy-123.com
+proxy-best.com
 proxy-bypass.com
 proxy-cheap.com
 proxy-creator-shadow-browser-1.duckdns.org
@@ -27431,7 +27402,6 @@ s16-us2.startpage.com
 s17-us2.startpage.com
 s18sef67.com
 s2.d3mik.ru
-s2.eniqx.online
 s2wd5kbq.com
 s3-oregon-1.s3-us-west-2.amazonaws.com
 s4-us2.startpage.com
@@ -28011,6 +27981,7 @@ speedvpn.homes
 speedycdn.fun
 speedycdn.space
 speedycdn.xyz
+speedyth.com
 spells.myaddr.dev
 spicevpn.com
 spide.network
@@ -28184,7 +28155,6 @@ studioai.freeddns.org
 studioexpresstt.com
 study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
-studystuff.bostoncareercounselor.com
 studysurf.com
 stufy.englishpapers.online
 stun.su
@@ -28465,6 +28435,7 @@ thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
 thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
+the-social-proxy.com
 the.simplecharity.com
 theadblocksg.duckdns.org
 thebestestproxyever.bid
@@ -28628,6 +28599,7 @@ toliyvpnline.online
 tomasvpn.pro
 tommattinglyda.site
 tonvpn.com
+toocoolforschool.donhoo.com
 toolara.net
 toolcio.com
 tools.development.sanluix.org
@@ -29801,6 +29773,7 @@ vpnzaychik.ru
 vpnzebra.com
 vpnzo-application.com
 vpork.com
+vpr.lol
 vprskun.com
 vps-11cf82ff.vps.ovh.ca
 vps-1a.rokian.net
@@ -30577,7 +30550,6 @@ yovbak.com
 yowhatsthe.date
 yowus.html-5.me
 yoyovpn.org
-yozoragames.mills-family.us
 ypork.com
 yrikse.com
 yrk70rea.com
