@@ -27,7 +27,6 @@
 *.1.baumgardner.us
 *.1.dns.noridev.moe
 *.1.hotelne.com
-*.1.petros-m.ir
 *.1.rdnls.ru
 *.1.rock-review.ru
 *.1.thetravelingtourguide.com
@@ -158,6 +157,7 @@
 *.123proxy.biz
 *.123proxy.me
 *.123sumo.net
+*.123torr.com
 *.123xhj.com
 *.1243523605.rsc.cdn77.org
 *.1257389168.rsc.cdn77.org
@@ -2632,6 +2632,7 @@
 *.boowuu.com
 *.borbgbfx.cc
 *.borderlessvpn.io
+*.bore.pub
 *.boredomarcade.xyz
 *.boredomss.a.ssl.fastly.net
 *.boredonasndkf.global.ssl.fastly.net
@@ -2788,7 +2789,6 @@
 *.bxvpn5.top
 *.bydcs.ipv64.net
 *.byebyedpivpn.help
-*.byevpn.help
 *.byewall.com
 *.bypassable.com
 *.bypassed.wtf
@@ -2903,7 +2903,6 @@
 *.cavecn.com
 *.caxc.atamanco.eu
 *.caytitf.com
-*.cb.gripe
 *.cc.075555.xyz
 *.cc2.v8er.net
 *.ccadguard.dynu.net
@@ -3369,6 +3368,7 @@
 *.cvpnm.org
 *.cvt-ic-us-adns-001.clearviewtechnology.net
 *.cxjxtnjdziinxq.xyz
+*.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 *.cybear.website
 *.cybearvpn.com
 *.cyber-gateway.net
@@ -5185,6 +5185,7 @@
 *.dns03.almir1904.eu
 *.dns1-secure.wifire.it
 *.dns1.13evl.com
+*.dns1.adblox.net
 *.dns1.api110.com
 *.dns1.blackrandcrf.ru
 *.dns1.conne.net
@@ -5275,6 +5276,7 @@
 *.dns9.quad9.net
 *.dns9999.duckdns.org
 *.dnsadguard.destaafif.my.id
+*.dnsbaru.id
 *.dnsbk.wns.watch
 *.dnsblock.grisumedia.de
 *.dnsbycomodo.com
@@ -5551,6 +5553,7 @@
 *.doh.xfinity.com
 *.doh.xorlet.ru
 *.doh.xyz
+*.doh.yspv.ru
 *.doh.ywhost.com
 *.doh.zhongbr.uk
 *.doh.zknt.org
@@ -6106,6 +6109,7 @@
 *.efanapi.com
 *.efanccyun.org
 *.efcloudvpn.com
+*.effuz.cn
 *.eglobaleducation.com
 *.egorovna.su
 *.egshe.myqnapcloud.com
@@ -6591,7 +6595,6 @@
 *.fei.youtop.top
 *.feiba.cyou
 *.feihouyun.com
-*.feijicloud.info
 *.feijijiasu.net
 *.feijiyunvpn.org
 *.feilunvpn.com
@@ -6825,7 +6828,6 @@
 *.freeconnect.link
 *.freeconnect.lol
 *.freediddy.buzz.cdn.cloudflare.net
-*.freedih.bostoncareercounselor.com
 *.freednet.org
 *.freedns.controld.com
 *.freedom.mydns.network
@@ -6980,7 +6982,6 @@
 *.fyvp8joh.com
 *.fzvip.cc
 *.g-65j.pages.dev
-*.g.eometryislife.bostoncareercounselor.com
 *.g01-cn.club
 *.g01.info
 *.g018fp82.com
@@ -7733,6 +7734,7 @@
 *.hidethis.fun
 *.hidethisip.net
 *.hidevpn.help
+*.hidevpn.info
 *.hideway.eu
 *.hideweb.org
 *.hidexc.org
@@ -7980,7 +7982,6 @@
 *.hotspotshield.com
 *.hotspotvpn.com
 *.hotstarproxy.com
-*.hotvpn.help
 *.houwangjiasu.com
 *.hoverfc.com
 *.howdy.id
@@ -9061,7 +9062,6 @@
 *.kuailian-zo.com
 *.kuailian.cc
 *.kuailian.dev
-*.kuailian.im
 *.kuailian.info
 *.kuailian.io
 *.kuailian.ooo
@@ -9077,6 +9077,7 @@
 *.kuailianfast.com
 *.kuailiangf.com
 *.kuailiangw.cyou
+*.kuailianivpn.com
 *.kuailianjiasu.com
 *.kuailianlets.com
 *.kuailianletsvpn.com
@@ -9219,6 +9220,7 @@
 *.learn.vcsa.superportret.ru
 *.learnaboutbillclinton.barellagirl.com
 *.learnaboutbillclinton.scrapitsoftware.com
+*.learnatschool.study
 *.learnbiologyquiz.win
 *.learnbla.org
 *.learnbridge.institute
@@ -9255,7 +9257,6 @@
 *.leonoir.online
 *.lerbix.xyz
 *.les-vpn.com
-*.lesuo.top
 *.letlab.online
 *.lets-connect-kuailian.com
 *.lets-go-connect.com
@@ -9419,7 +9420,6 @@
 *.login-lawviewfile-krudyslaws.net
 *.login-shareafile-ofelegant-additions.net
 *.login.911s5.net
-*.login.bostoncareercounselor.com
 *.login.cmnjl.com
 *.login.quiz-me.org
 *.login.vincenzodimaro.it
@@ -9613,9 +9613,6 @@
 *.mathhomeworkplus.arpangautam.com.np
 *.mathhomeworkplus.chickenkiller.com
 *.mathisawesome.lol
-*.mathisl.ife.bostoncareercounselor.com
-*.mathislif.e.bostoncareercounselor.com
-*.mathislife.bostoncareercounselor.com
 *.mathisveryfun.theworkpc.com
 *.mathlearning.tech
 *.mathnodes.com
@@ -9733,7 +9730,6 @@
 *.mikatos.de
 *.mikewaddick.com
 *.mikrobill.dns-cloud.net
-*.mikrotikvpn.help
 *.miku.hair
 *.miku.hair.cdn.cloudflare.net
 *.miku.lat
@@ -10174,6 +10170,7 @@
 *.net4ebur.fra1.digitaloceanspaces.com
 *.netaltr.com
 *.netapult.net
+*.netaver.my.id
 *.netbird.io
 *.netcup.mismat.ch
 *.netdefenderpro.com
@@ -10424,7 +10421,6 @@
 *.novayjr9g.info
 *.novproxy.com
 *.nowcache.com
-*.nowgg.cfd
 *.nowhiteflags.xyz
 *.nowvpn.pro
 *.noxcrow.net
@@ -10598,6 +10594,7 @@
 *.omqpguha.com
 *.onards.am
 *.onconnect.info
+*.ondevicevpn.xyz
 *.one.one.one.one
 *.onecat.cloud
 *.onecat01-ltya8xek.top
@@ -10880,6 +10877,7 @@
 *.peer2profit.global
 *.peer2profit.in
 *.peets.pro
+*.peiqiangw.com
 *.peiqianjc.com
 *.pendrawer.com
 *.penetrator.shurakenas.ru
@@ -11406,6 +11404,7 @@
 *.proxyrepublic.com
 *.proxyrise.com
 *.proxyrola.learntechnologyapp.com
+*.proxyrooms.com
 *.proxyroxy.net
 *.proxys.io
 *.proxysan.info
@@ -12087,7 +12086,6 @@
 *.sbrce1ah.com
 *.sc-aff.cc
 *.sc-dessmann.com
-*.sc.ienceislife.bostoncareercounselor.com
 *.sc2build.ru
 *.scandiums.org
 *.scanners.fun
@@ -12095,7 +12093,6 @@
 *.school-cool.f5.si
 *.school-ilove.vercel.app
 *.school-websites.us
-*.school.bostoncareercounselor.com
 *.schoolcar1.camdvr.org
 *.schoolcomminicate.com
 *.schoolcool.ddnsfree.com
@@ -13041,7 +13038,6 @@
 *.thehoneyponger.org
 *.thejungla.com
 *.thelastempire.easterndns.com
-*.themathoffun.xyz
 *.theme.basic.voomi.com
 *.themebm.com
 *.thenotionplus.top
@@ -14193,6 +14189,7 @@
 *.vpnid.lol
 *.vpnifyapp.com
 *.vpnifyultra.xyz
+*.vpnimus.com
 *.vpnincloud.com
 *.vpnindex.net
 *.vpnindia.help
@@ -14345,6 +14342,7 @@
 *.vpnunlimitedapp.com
 *.vpnuse.com
 *.vpnv.cc
+*.vpnv2ray.com
 *.vpnv6.com
 *.vpnventure.xyz
 *.vpnvip.com
@@ -14788,7 +14786,6 @@
 *.xhj1314.com
 *.xhj777.com
 *.xhjpro.com
-*.xholgm.top
 *.xianmfenglinktools.com
 *.xianxinhn.xyz
 *.xianyujsq.com
@@ -15408,7 +15405,6 @@
 1.baumgardner.us
 1.dns.noridev.moe
 1.hotelne.com
-1.petros-m.ir
 1.rdnls.ru
 1.rock-review.ru
 1.thetravelingtourguide.com
@@ -15539,6 +15535,7 @@
 123proxy.biz
 123proxy.me
 123sumo.net
+123torr.com
 123xhj.com
 1243523605.rsc.cdn77.org
 1257389168.rsc.cdn77.org
@@ -18013,6 +18010,7 @@ boostvpn.top
 boowuu.com
 borbgbfx.cc
 borderlessvpn.io
+bore.pub
 boredomarcade.xyz
 boredomss.a.ssl.fastly.net
 boredonasndkf.global.ssl.fastly.net
@@ -18169,7 +18167,6 @@ bxvpn2.top
 bxvpn5.top
 bydcs.ipv64.net
 byebyedpivpn.help
-byevpn.help
 byewall.com
 bypassable.com
 bypassed.wtf
@@ -18284,7 +18281,6 @@ caveaa.com
 cavecn.com
 caxc.atamanco.eu
 caytitf.com
-cb.gripe
 cc.075555.xyz
 cc2.v8er.net
 ccadguard.dynu.net
@@ -18750,6 +18746,7 @@ cv2.us
 cvpnm.org
 cvt-ic-us-adns-001.clearviewtechnology.net
 cxjxtnjdziinxq.xyz
+cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 cybear.website
 cybearvpn.com
 cyber-gateway.net
@@ -20566,6 +20563,7 @@ dns02.enginyring.com
 dns03.almir1904.eu
 dns1-secure.wifire.it
 dns1.13evl.com
+dns1.adblox.net
 dns1.api110.com
 dns1.blackrandcrf.ru
 dns1.conne.net
@@ -20656,6 +20654,7 @@ dns8.org
 dns9.quad9.net
 dns9999.duckdns.org
 dnsadguard.destaafif.my.id
+dnsbaru.id
 dnsbk.wns.watch
 dnsblock.grisumedia.de
 dnsbycomodo.com
@@ -20932,6 +20931,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -21487,6 +21487,7 @@ eepresearch.org
 efanapi.com
 efanccyun.org
 efcloudvpn.com
+effuz.cn
 eglobaleducation.com
 egorovna.su
 egshe.myqnapcloud.com
@@ -21972,7 +21973,6 @@ feherb.xyz
 fei.youtop.top
 feiba.cyou
 feihouyun.com
-feijicloud.info
 feijijiasu.net
 feijiyunvpn.org
 feilunvpn.com
@@ -22206,7 +22206,6 @@ freecityvpn.com
 freeconnect.link
 freeconnect.lol
 freediddy.buzz.cdn.cloudflare.net
-freedih.bostoncareercounselor.com
 freednet.org
 freedns.controld.com
 freedom.mydns.network
@@ -22361,7 +22360,6 @@ fyi.ishan-m.likes.anvita.spacejamhd.com
 fyvp8joh.com
 fzvip.cc
 g-65j.pages.dev
-g.eometryislife.bostoncareercounselor.com
 g01-cn.club
 g01.info
 g018fp82.com
@@ -23114,6 +23112,7 @@ hidethis.app
 hidethis.fun
 hidethisip.net
 hidevpn.help
+hidevpn.info
 hideway.eu
 hideweb.org
 hidexc.org
@@ -23361,7 +23360,6 @@ hotfreevpn.com
 hotspotshield.com
 hotspotvpn.com
 hotstarproxy.com
-hotvpn.help
 houwangjiasu.com
 hoverfc.com
 howdy.id
@@ -24442,7 +24440,6 @@ kuailian-wp.com
 kuailian-zo.com
 kuailian.cc
 kuailian.dev
-kuailian.im
 kuailian.info
 kuailian.io
 kuailian.ooo
@@ -24458,6 +24455,7 @@ kuailianccn.com.cn
 kuailianfast.com
 kuailiangf.com
 kuailiangw.cyou
+kuailianivpn.com
 kuailianjiasu.com
 kuailianlets.com
 kuailianletsvpn.com
@@ -24600,6 +24598,7 @@ learn.myclarevision.com
 learn.vcsa.superportret.ru
 learnaboutbillclinton.barellagirl.com
 learnaboutbillclinton.scrapitsoftware.com
+learnatschool.study
 learnbiologyquiz.win
 learnbla.org
 learnbridge.institute
@@ -24636,7 +24635,6 @@ leomessi.goooalir.co.uk
 leonoir.online
 lerbix.xyz
 les-vpn.com
-lesuo.top
 letlab.online
 lets-connect-kuailian.com
 lets-go-connect.com
@@ -24800,7 +24798,6 @@ logcraft.shop
 login-lawviewfile-krudyslaws.net
 login-shareafile-ofelegant-additions.net
 login.911s5.net
-login.bostoncareercounselor.com
 login.cmnjl.com
 login.quiz-me.org
 login.vincenzodimaro.it
@@ -24994,9 +24991,6 @@ mathhelp123.pages.dev
 mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
 mathisawesome.lol
-mathisl.ife.bostoncareercounselor.com
-mathislif.e.bostoncareercounselor.com
-mathislife.bostoncareercounselor.com
 mathisveryfun.theworkpc.com
 mathlearning.tech
 mathnodes.com
@@ -25114,7 +25108,6 @@ mijoregner.de
 mikatos.de
 mikewaddick.com
 mikrobill.dns-cloud.net
-mikrotikvpn.help
 miku.hair
 miku.hair.cdn.cloudflare.net
 miku.lat
@@ -25555,6 +25548,7 @@ net4ebur.fra1.cdn.digitaloceanspaces.com
 net4ebur.fra1.digitaloceanspaces.com
 netaltr.com
 netapult.net
+netaver.my.id
 netbird.io
 netcup.mismat.ch
 netdefenderpro.com
@@ -25805,7 +25799,6 @@ novatech.fun
 novayjr9g.info
 novproxy.com
 nowcache.com
-nowgg.cfd
 nowhiteflags.xyz
 nowvpn.pro
 noxcrow.net
@@ -25979,6 +25972,7 @@ omorkovka.ru
 omqpguha.com
 onards.am
 onconnect.info
+ondevicevpn.xyz
 one.one.one.one
 onecat.cloud
 onecat01-ltya8xek.top
@@ -26261,6 +26255,7 @@ peekvpn.online
 peer2profit.global
 peer2profit.in
 peets.pro
+peiqiangw.com
 peiqianjc.com
 pendrawer.com
 penetrator.shurakenas.ru
@@ -26787,6 +26782,7 @@ proxyrack.com
 proxyrepublic.com
 proxyrise.com
 proxyrola.learntechnologyapp.com
+proxyrooms.com
 proxyroxy.net
 proxys.io
 proxysan.info
@@ -27468,7 +27464,6 @@ sbknvp.xyz
 sbrce1ah.com
 sc-aff.cc
 sc-dessmann.com
-sc.ienceislife.bostoncareercounselor.com
 sc2build.ru
 scandiums.org
 scanners.fun
@@ -27476,7 +27471,6 @@ schimtar.com
 school-cool.f5.si
 school-ilove.vercel.app
 school-websites.us
-school.bostoncareercounselor.com
 schoolcar1.camdvr.org
 schoolcomminicate.com
 schoolcool.ddnsfree.com
@@ -28422,7 +28416,6 @@ thehoney.net
 thehoneyponger.org
 thejungla.com
 thelastempire.easterndns.com
-themathoffun.xyz
 theme.basic.voomi.com
 themebm.com
 thenotionplus.top
@@ -29574,6 +29567,7 @@ vpni.lol
 vpnid.lol
 vpnifyapp.com
 vpnifyultra.xyz
+vpnimus.com
 vpnincloud.com
 vpnindex.net
 vpnindia.help
@@ -29726,6 +29720,7 @@ vpnunlimited.help
 vpnunlimitedapp.com
 vpnuse.com
 vpnv.cc
+vpnv2ray.com
 vpnv6.com
 vpnventure.xyz
 vpnvip.com
@@ -30169,7 +30164,6 @@ xhj123.xyz
 xhj1314.com
 xhj777.com
 xhjpro.com
-xholgm.top
 xianmfenglinktools.com
 xianxinhn.xyz
 xianyujsq.com
